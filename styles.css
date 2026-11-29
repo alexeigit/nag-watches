@@ -1,3 +1,6 @@
+.model-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 24px; max-width: calc(1560px + 3rem); margin-bottom: 20px; background: transparent; }
+.model-heading h3 { margin: 6px 0 0; font-size: 31px; font-weight: 500; letter-spacing: -.04em; }
+.model-heading .play-link { padding-block: 6px; text-decoration: underline; text-underline-offset: 3px; }
 .model-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 390px)); gap: 1rem; align-items: start; }
 .model-gallery video { display: block; width: calc(100% - 2px); margin: 1px; aspect-ratio: 1; object-fit: contain; background: #101010; }
 @media (max-width: 920px) { .model-gallery { grid-template-columns: repeat(2, minmax(0, 390px)); } }
