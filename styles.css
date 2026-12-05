@@ -10,10 +10,14 @@
 .catalog, .legal { --bronze: #805b39; }
 .legal .brand small { color: #686257; }
 .legal-hero h1 { hyphens: auto; overflow-wrap: anywhere; }
-.missing { max-width: 46rem; margin: auto; padding: 14vh 7vw; }
-.missing h1 { font-size: clamp(2rem, 5vw, 4rem); line-height: 1.08; }
-.missing h1 span { display: block; margin-top: .3em; }
-.missing a { display: inline-block; margin: 0 1.5rem .75rem 0; text-decoration: underline; text-underline-offset: .25em; }
+.missing-page { min-height: 100vh; display: flex; flex-direction: column; }
+.missing { flex: 1; display: grid; align-content: center; padding: clamp(3rem, 8vw, 7rem) 8vw; background: var(--paper); color: var(--paper-ink); }
+.missing .eyebrow { color: #805b39; font-size: 15px; }
+.missing h1 { margin: .25em 0 .55em; font-size: clamp(2.4rem, 6vw, 6rem); font-weight: 400; letter-spacing: -.05em; line-height: 1.03; }
+.missing h1 span { display: block; color: #625e57; font: italic .68em/1.2 Georgia, serif; margin-top: .25em; letter-spacing: -.03em; }
+.missing-links { display: flex; flex-wrap: wrap; gap: .75rem 2rem; }
+.missing-links a { padding-block: .65rem; text-decoration: underline; text-underline-offset: .25em; }
+.missing-links a:hover { color: #805b39; }
 @media (max-width: 560px) {
   nav { flex-direction: column; gap: .75rem; }
   nav > div { width: 100%; gap: .4rem 1rem; justify-content: flex-start; }
