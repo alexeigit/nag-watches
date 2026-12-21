@@ -45,4 +45,7 @@ for (const model of document.querySelectorAll('.collection article')) {
 }
 
 dialog.querySelector('button').addEventListener('click', () => dialog.close());
-dialog.addEventListener('close', () => player.replaceChildren());
+dialog.addEventListener('close', () => {
+  // A queued close event can arrive after the next video opens.
+  if (!dialog.open) player.replaceChildren();
+});
