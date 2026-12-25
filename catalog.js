@@ -29,6 +29,7 @@ for (const model of document.querySelectorAll('.collection article')) {
   }
 
   const movie = model.querySelector('.movie');
+  if (!movie) continue;
   movie.addEventListener('click', event => {
     if (!dialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey) return;
     event.preventDefault();

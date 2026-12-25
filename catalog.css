@@ -30,6 +30,10 @@ h1 em { font-family: Georgia, serif; color: var(--copper); white-space: nowrap; 
 .collection { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: clamp(18px, 2.4vw, 34px); }
 article { --halo: #50402b; background: #141412; color: #faf6ef; border-radius: 18px; overflow: hidden; }
 #nag-a2 { --halo: #394334; }
+#nag-a3 { --halo: #173666; }
+#nag-a3 .actions { justify-content: center; }
+.coming-soon { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 15px; }
+.coming-soon::before { content: ''; width: 7px; height: 7px; background: #91c5ff; border-radius: 50%; }
 header { gap: 8px; padding: 24px 5% 0; }
 header span { font-size: 13px; color: #ccc7bd; text-align: right; text-wrap: balance; }
 h2 { font-size: clamp(25px, 2.15vw, 32px); font-weight: 500; letter-spacing: -.04em; }
@@ -38,7 +42,8 @@ article h2 { white-space: nowrap; }
 .dial { display: block; width: min(68%, 330px); margin: auto; border-radius: 50%; box-shadow: 0 12px 30px #0009, 0 0 0 1px #ffffff25; }
 article img { width: 100%; height: auto; display: block; border-radius: 50%; }
 .selector { margin: 13px auto 10px; max-width: 242px; }
-.selector span { font-size: 14px; }
+.selector span { font-size: 14px; text-align: center; }
+.selector button { flex-shrink: 0; }
 .selector button, dialog button { width: 42px; height: 42px; border-radius: 50%; font: 26px/1 Arial, sans-serif; }
 .selector button:hover, dialog button:hover { background: #ffffff19; }
 .styles { justify-content: center; gap: clamp(3px,.45vw,8px); }
@@ -63,7 +68,13 @@ dialog header { padding: 7px 14px 7px 20px; }
 dialog h2 { font-size: 19px; }
 dialog a { display: inline-block; padding: 16px 20px; font-size: 14px; text-decoration: underline; }
 iframe { display: block; width: 100%; aspect-ratio: 16/9; border: none; }
-@media (max-width: 900px) {
+@media (min-width: 1080px) {
+  .collection { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 761px) and (max-width: 1079px) {
+  #nag-a3 { grid-column: 1 / -1; justify-self: center; width: calc((100% - 2.4vw) / 2); }
+}
+@media (max-width: 900px), (min-width: 1080px) {
   .actions a { font-size: 13px; gap: 6px; }
   .store { padding-inline: 12px; }
   .styles a { padding: 2px; }
@@ -79,11 +90,13 @@ iframe { display: block; width: 100%; aspect-ratio: 16/9; border: none; }
   h1 { padding: 26px 0 22px; }
   header { padding-top: 18px; }
   .stage { padding-block: 18px; }
+  #nag-a3 .styles a { width: min(14%, 46px); }
   .actions { padding-block: 12px; }
   #custom, footer { align-items: start; flex-direction: column; gap: 14px; }
   #custom { padding: 32px 0; }
 }
 @media (max-width: 365px) {
+  #nag-a3 h2 { font-size: 22px; }
   .actions { flex-direction: column; gap: 2px; }
   .store { width: 100%; }
 }
