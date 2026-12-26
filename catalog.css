@@ -31,9 +31,6 @@ h1 em { font-family: Georgia, serif; color: var(--copper); white-space: nowrap; 
 article { --halo: #50402b; background: #141412; color: #faf6ef; border-radius: 18px; overflow: hidden; }
 #nag-a2 { --halo: #394334; }
 #nag-a3 { --halo: #173666; }
-#nag-a3 .actions { justify-content: center; }
-.coming-soon { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 15px; }
-.coming-soon::before { content: ''; width: 7px; height: 7px; background: #91c5ff; border-radius: 50%; }
 header { gap: 8px; padding: 24px 5% 0; }
 header span { font-size: 13px; color: #ccc7bd; text-align: right; text-wrap: balance; }
 h2 { font-size: clamp(25px, 2.15vw, 32px); font-weight: 500; letter-spacing: -.04em; }
