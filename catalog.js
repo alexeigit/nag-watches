@@ -1,7 +1,17 @@
 const dialog = document.querySelector('dialog[aria-labelledby=video-title]');
 const player = dialog.querySelector('.player');
 
-for (const model of document.querySelectorAll('.collection article')) {
+const models = document.querySelectorAll('.collection article');
+const languageLink = document.querySelector('.language a');
+
+function syncLanguageLink() {
+  const active = [...models].find(model => '#' + model.id === location.hash);
+  languageLink.hash = active ? active.id : '';
+}
+syncLanguageLink();
+window.addEventListener('hashchange', syncLanguageLink);
+
+for (const model of models) {
   const preview = model.querySelector('.dial img');
   const label = model.querySelector('.selector span');
   const styles = [...model.querySelectorAll('.styles a')];

@@ -74,9 +74,7 @@ async function render() {
   }
 }
 
-function openPreview(event) {
-  if (event.ctrlKey || event.metaKey || event.shiftKey) return;
-  event.preventDefault();
+function openPreview() {
   const index = gallery.findIndex(item => item.hasAttribute('aria-current'));
   draft = selection ? {...selection} : preset(Math.max(0, index));
   canvas.getContext('2d').drawImage(selection ? custom : image, 0, 0, canvas.width, canvas.height);
@@ -115,15 +113,9 @@ card.addEventListener('click', event => {
   selection = null;
   custom.hidden = true;
   image.hidden = false;
-  link.href = image.src;
 });
 
 if (modal.showModal && canvas.getContext('2d')?.roundRect && Image.prototype.decode) {
   trigger.hidden = false;
-  link.setAttribute('aria-haspopup', 'dialog');
   trigger.addEventListener('click', openPreview);
-  link.addEventListener('click', openPreview);
-  document.querySelector('.language a').addEventListener('click', event => {
-    if (location.hash === '#nag-a4') event.currentTarget.hash = 'nag-a4';
-  });
 }
