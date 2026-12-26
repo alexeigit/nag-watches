@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="ru" href="https://nag.watch/ru/">
   <link rel="alternate" hreflang="x-default" href="https://nag.watch/">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
-  <link rel="stylesheet" href="/catalog.css?v=3">
+  <link rel="stylesheet" href="/catalog.css?v=4">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NAG Watches">
   <meta property="og:title" content="NAG Watches — циферблаты для Wear OS">
@@ -28,7 +28,8 @@
   <meta name="twitter:description" content="Пополняемая коллекция авторских циферблатов NAG для Wear OS.">
   <meta name="twitter:image" content="https://nag.watch/products/nag-a1-share.jpg">
   <meta name="twitter:image:alt" content="Циферблат NAG-A1 для Wear OS">
-  <script defer src="/catalog.js?v=3"></script>
+  <script defer src="/catalog.js?v=4"></script>
+  <script type="module" src="/products/a4/try.js"></script>
 </head>
 <body>
   <nav><a class="brand" href="./">NAG<small>WATCHES</small></a><div><a href="#catalog">Циферблаты</a><a href="#custom">На заказ</a><a href="privacy/">Конфиденциальность</a><span class="language"><a href="../" lang="en">EN</a><b>RU</b></span></div></nav>
@@ -124,6 +125,39 @@
           <a class="movie" href="https://youtu.be/fb0R7hSAm_s" target="_blank" rel="noopener"><span aria-hidden="true"></span>Видео на YouTube</a>
         </div>
       </article>
+      <article id="nag-a4" aria-labelledby="nag-a4-title">
+        <header>
+          <h2 id="nag-a4-title">NAG-A4</h2>
+          <span>Закрытый тест · Wear OS 5+</span>
+        </header>
+        <div class="stage">
+          <a class="dial" href="/products/nag-a4-sapphire-ru.webp" aria-label="Примерить NAG-A4">
+            <img src="/products/nag-a4-sapphire-ru.webp" alt="Сапфировое крыло, стальные стрелки и арабские цифры" width="780" height="780" loading="lazy">
+          </a>
+          <button type="button" class="try-on" aria-haspopup="dialog" aria-controls="fitting" hidden>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 5h4m4 0h6M1 11h7m4 0h3"/><circle cx="7" cy="5" r="2"/><circle cx="10" cy="11" r="2"/></svg>
+            Примерить
+          </button>
+          <div class="selector">
+            <button type="button" aria-label="Предыдущий вариант NAG-A4" data-step="-1">‹</button>
+            <span aria-live="polite">Сапфир · Сталь</span>
+            <button type="button" aria-label="Следующий вариант NAG-A4" data-step="1">›</button>
+          </div>
+          <div class="styles" role="group" aria-label="Оформление NAG-A4">
+            <a href="/products/nag-a4-sapphire-ru.webp" title="Сапфир · Сталь" aria-label="Сапфир · Сталь" aria-current="true"><img src="/products/nag-a4-sapphire-ru.webp" alt="Сапфировое крыло, стальные стрелки и арабские цифры" loading="lazy"></a>
+            <a href="/products/nag-a4-emerald-ru.webp" title="Изумруд · Золото" aria-label="Изумруд · Золото"><img src="/products/nag-a4-emerald-ru.webp" alt="Изумрудное крыло, золотые стрелки и римские цифры" loading="lazy"></a>
+            <a href="/products/nag-a4-graphite-ru.webp" title="Графит · Лёд" aria-label="Графит · Лёд"><img src="/products/nag-a4-graphite-ru.webp" alt="Графитовое крыло, ледяные голубые стрелки и метки" loading="lazy"></a>
+            <a href="/products/nag-a4-burgundy-ru.webp" title="Бургунди · Розовое золото" aria-label="Бургунди · Розовое золото"><img src="/products/nag-a4-burgundy-ru.webp" alt="Бордовое крыло, стрелки цвета розового золота и арабские цифры" loading="lazy"></a>
+            <a href="/products/nag-a4-amethyst-ru.webp" title="Аметист · Мята" aria-label="Аметист · Мята"><img src="/products/nag-a4-amethyst-ru.webp" alt="Аметистовое крыло, мятные стрелки и римские цифры" loading="lazy"></a>
+            <a href="/products/nag-a4-bronze-ru.webp" title="Бронза · Коралл" aria-label="Бронза · Коралл"><img src="/products/nag-a4-bronze-ru.webp" alt="Бронзовое крыло, коралловые стрелки и метки" loading="lazy"></a>
+            <a href="/products/nag-a4-ambient.webp" title="Режим AOD" aria-label="Режим AOD"><img src="/products/nag-a4-ambient.webp" alt="Тонкие стрелки, время и дата на чёрном экране" loading="lazy"></a>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="store" href="https://play.google.com/apps/testing/org.naggisoft.naga4" target="_blank" rel="noopener">Google Play <span aria-hidden="true">↗</span></a>
+          <a class="movie" href="https://youtu.be/kIP2MV87ZYg" target="_blank" rel="noopener"><span aria-hidden="true"></span>Видео на YouTube</a>
+        </div>
+      </article>
     </div>
     <section id="custom">
       <div>
@@ -140,6 +174,30 @@
     </header>
     <div class="player"></div>
     <a target="_blank" rel="noopener">Открыть на YouTube ↗</a>
+  </dialog>
+  <dialog id="fitting" aria-labelledby="fit-title">
+    <header>
+      <h2 id="fit-title">NAG-A4 · Примерка</h2>
+      <button type="button" class="dismiss" aria-label="Закрыть примерку">×</button>
+    </header>
+    <div class="studio">
+      <div class="mirror">
+        <canvas width="900" height="900" role="img" aria-label="NAG-A4"></canvas>
+        <p role="status">Демонстрационные показания</p>
+      </div>
+      <div class="options">
+        <fieldset data-key="background"><legend>Фон <output></output></legend><div class="swatches"><button type="button" title="Сапфир" aria-label="Сапфир" value="0"></button><button type="button" title="Изумруд" aria-label="Изумруд" value="1"></button><button type="button" title="Графит" aria-label="Графит" value="2"></button><button type="button" title="Бургунди" aria-label="Бургунди" value="3"></button><button type="button" title="Аметист" aria-label="Аметист" value="4"></button><button type="button" title="Бронза" aria-label="Бронза" value="5"></button></div></fieldset>
+        <fieldset data-key="hands"><legend>Стрелки <output></output></legend><div class="swatches"><button type="button" title="Сталь" aria-label="Сталь" value="0"></button><button type="button" title="Золото" aria-label="Золото" value="1"></button><button type="button" title="Розовое золото" aria-label="Розовое золото" value="2"></button><button type="button" title="Лёд" aria-label="Лёд" value="3"></button><button type="button" title="Мята" aria-label="Мята" value="4"></button><button type="button" title="Коралл" aria-label="Коралл" value="5"></button></div></fieldset>
+        <fieldset data-key="variant"><legend>Положение времени</legend><div class="choices"><button type="button" value="0">A · Сверху</button><button type="button" value="1">B · Снизу</button></div></fieldset>
+        <fieldset data-key="markers"><legend>Часовые метки</legend><div class="choices"><button type="button" value="0">Индексы</button><button type="button" value="1">Арабские</button><button type="button" value="2">Римские</button></div></fieldset>
+        <fieldset data-key="digits"><legend>Цифры времени</legend><div class="choices"><button type="button" value="0">Гротеск</button><button type="button" value="1">Антиква</button><button type="button" value="2">Узкие</button></div></fieldset>
+        <label class="battery">Заряд <input type="range" min="0" max="100" value="85" aria-label="Заряд батареи"><output>85%</output></label>
+        <div class="fit-end">
+          <label><input type="checkbox"> Режим AOD</label>
+          <button type="button" class="done">Готово</button>
+        </div>
+      </div>
+    </div>
   </dialog>
   <footer><a class="brand" href="./">NAG<small>WATCHES</small></a><span>Авторские циферблаты для Wear OS</span><a href="privacy/">Политика конфиденциальности</a><a href="mailto:alexeisab@gmail.com">Email</a><span>© 2026 NAG Watches</span></footer>
 </body>

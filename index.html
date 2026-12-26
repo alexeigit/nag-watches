@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="ru" href="https://nag.watch/ru/">
   <link rel="alternate" hreflang="x-default" href="https://nag.watch/">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
-  <link rel="stylesheet" href="/catalog.css?v=3">
+  <link rel="stylesheet" href="/catalog.css?v=4">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NAG Watches">
   <meta property="og:title" content="NAG Watches — Watch Faces for Wear OS">
@@ -28,7 +28,8 @@
   <meta name="twitter:description" content="A growing collection of original NAG watch faces for Wear OS.">
   <meta name="twitter:image" content="https://nag.watch/products/nag-a1-share.jpg">
   <meta name="twitter:image:alt" content="NAG-A1 watch face for Wear OS">
-  <script defer src="/catalog.js?v=3"></script>
+  <script defer src="/catalog.js?v=4"></script>
+  <script type="module" src="/products/a4/try.js"></script>
 </head>
 <body>
   <nav><a class="brand" href="./">NAG<small>WATCHES</small></a><div><a href="#catalog">Watch faces</a><a href="#custom">Custom design</a><a href="privacy/">Privacy</a><span class="language"><b>EN</b><a href="ru/" lang="ru">RU</a></span></div></nav>
@@ -124,6 +125,39 @@
           <a class="movie" href="https://youtu.be/fb0R7hSAm_s" target="_blank" rel="noopener"><span aria-hidden="true"></span>Watch on YouTube</a>
         </div>
       </article>
+      <article id="nag-a4" aria-labelledby="nag-a4-title">
+        <header>
+          <h2 id="nag-a4-title">NAG-A4</h2>
+          <span>Closed test · Wear OS 5+</span>
+        </header>
+        <div class="stage">
+          <a class="dial" href="/products/nag-a4-sapphire.webp" aria-label="Try on NAG-A4">
+            <img src="/products/nag-a4-sapphire.webp" alt="Sapphire wing, steel hands and Arabic numerals" width="780" height="780" loading="lazy">
+          </a>
+          <button type="button" class="try-on" aria-haspopup="dialog" aria-controls="fitting" hidden>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 5h4m4 0h6M1 11h7m4 0h3"/><circle cx="7" cy="5" r="2"/><circle cx="10" cy="11" r="2"/></svg>
+            Try on
+          </button>
+          <div class="selector">
+            <button type="button" aria-label="Previous style NAG-A4" data-step="-1">‹</button>
+            <span aria-live="polite">Sapphire · Steel</span>
+            <button type="button" aria-label="Next style NAG-A4" data-step="1">›</button>
+          </div>
+          <div class="styles" role="group" aria-label="Styles NAG-A4">
+            <a href="/products/nag-a4-sapphire.webp" title="Sapphire · Steel" aria-label="Sapphire · Steel" aria-current="true"><img src="/products/nag-a4-sapphire.webp" alt="Sapphire wing, steel hands and Arabic numerals" loading="lazy"></a>
+            <a href="/products/nag-a4-emerald.webp" title="Emerald · Gold" aria-label="Emerald · Gold"><img src="/products/nag-a4-emerald.webp" alt="Emerald wing, gold hands and Roman numerals" loading="lazy"></a>
+            <a href="/products/nag-a4-graphite.webp" title="Graphite · Ice" aria-label="Graphite · Ice"><img src="/products/nag-a4-graphite.webp" alt="Graphite wing with ice-blue hands and baton markers" loading="lazy"></a>
+            <a href="/products/nag-a4-burgundy.webp" title="Burgundy · Rose gold" aria-label="Burgundy · Rose gold"><img src="/products/nag-a4-burgundy.webp" alt="Burgundy wing, rose gold hands and Arabic numerals" loading="lazy"></a>
+            <a href="/products/nag-a4-amethyst.webp" title="Amethyst · Mint" aria-label="Amethyst · Mint"><img src="/products/nag-a4-amethyst.webp" alt="Amethyst wing, mint hands and Roman numerals" loading="lazy"></a>
+            <a href="/products/nag-a4-bronze.webp" title="Bronze · Coral" aria-label="Bronze · Coral"><img src="/products/nag-a4-bronze.webp" alt="Bronze wing with coral hands and baton markers" loading="lazy"></a>
+            <a href="/products/nag-a4-ambient.webp" title="Always-on display" aria-label="Always-on display"><img src="/products/nag-a4-ambient.webp" alt="Slim hands, digital time and date on a black display" loading="lazy"></a>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="store" href="https://play.google.com/apps/testing/org.naggisoft.naga4" target="_blank" rel="noopener">Google Play <span aria-hidden="true">↗</span></a>
+          <a class="movie" href="https://youtu.be/kIP2MV87ZYg" target="_blank" rel="noopener"><span aria-hidden="true"></span>Watch on YouTube</a>
+        </div>
+      </article>
     </div>
     <section id="custom">
       <div>
@@ -140,6 +174,30 @@
     </header>
     <div class="player"></div>
     <a target="_blank" rel="noopener">Open on YouTube ↗</a>
+  </dialog>
+  <dialog id="fitting" aria-labelledby="fit-title">
+    <header>
+      <h2 id="fit-title">NAG-A4 · Try on</h2>
+      <button type="button" class="dismiss" aria-label="Close preview">×</button>
+    </header>
+    <div class="studio">
+      <div class="mirror">
+        <canvas width="900" height="900" role="img" aria-label="NAG-A4"></canvas>
+        <p role="status">Sample readings</p>
+      </div>
+      <div class="options">
+        <fieldset data-key="background"><legend>Dial <output></output></legend><div class="swatches"><button type="button" title="Sapphire" aria-label="Sapphire" value="0"></button><button type="button" title="Emerald" aria-label="Emerald" value="1"></button><button type="button" title="Graphite" aria-label="Graphite" value="2"></button><button type="button" title="Burgundy" aria-label="Burgundy" value="3"></button><button type="button" title="Amethyst" aria-label="Amethyst" value="4"></button><button type="button" title="Bronze" aria-label="Bronze" value="5"></button></div></fieldset>
+        <fieldset data-key="hands"><legend>Hands <output></output></legend><div class="swatches"><button type="button" title="Steel" aria-label="Steel" value="0"></button><button type="button" title="Gold" aria-label="Gold" value="1"></button><button type="button" title="Rose gold" aria-label="Rose gold" value="2"></button><button type="button" title="Ice" aria-label="Ice" value="3"></button><button type="button" title="Mint" aria-label="Mint" value="4"></button><button type="button" title="Coral" aria-label="Coral" value="5"></button></div></fieldset>
+        <fieldset data-key="variant"><legend>Time position</legend><div class="choices"><button type="button" value="0">A · Top</button><button type="button" value="1">B · Bottom</button></div></fieldset>
+        <fieldset data-key="markers"><legend>Hour markers</legend><div class="choices"><button type="button" value="0">Batons</button><button type="button" value="1">Arabic</button><button type="button" value="2">Roman</button></div></fieldset>
+        <fieldset data-key="digits"><legend>Digital time</legend><div class="choices"><button type="button" value="0">Sans serif</button><button type="button" value="1">Serif</button><button type="button" value="2">Narrow</button></div></fieldset>
+        <label class="battery">Battery <input type="range" min="0" max="100" value="85" aria-label="Battery level"><output>85%</output></label>
+        <div class="fit-end">
+          <label><input type="checkbox"> Always-on display</label>
+          <button type="button" class="done">Done</button>
+        </div>
+      </div>
+    </div>
   </dialog>
   <footer><a class="brand" href="./">NAG<small>WATCHES</small></a><span>Original watch faces for Wear OS</span><a href="privacy/">Privacy Policy</a><a href="mailto:alexeisab@gmail.com">Email</a><span>© 2026 NAG Watches</span></footer>
 </body>

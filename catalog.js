@@ -1,4 +1,4 @@
-const dialog = document.querySelector('dialog');
+const dialog = document.querySelector('dialog[aria-labelledby=video-title]');
 const player = dialog.querySelector('.player');
 
 for (const model of document.querySelectorAll('.collection article')) {
