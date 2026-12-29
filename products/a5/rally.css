@@ -1,0 +1,44 @@
+#nag-a5 { --halo: #733719; scroll-margin-top: 16px; grid-column: 1 / -1; width: min(100%, 560px); justify-self: center; }
+#nag-a5 .stage { position: relative; }
+#nag-a5 .selector { max-width: 324px; }
+#nag-a5 .dial img[hidden] { display: none; }
+#nag-a5 .dial canvas:not([hidden]) { display: block; width: 100%; height: auto; border-radius: 50%; }
+#nag-a5 .actions { color: #ccc7bd; font-size: 14px; min-height: 78px; }
+#nag-a5 .styles a { width: min(13%, 46px); }
+#fitting-a5 { width: min(94vw, 960px); max-height: 94dvh; color: #faf6ef; }
+#fitting-a5 header { border-bottom: 1px solid #ffffff20; padding-left: 26px; }
+#fitting-a5 .mirror { background-image: radial-gradient(ellipse closest-side, #733719, transparent); }
+#fitting-a5 .options { min-width: 0; gap: 12px; }
+#fitting-a5 .swatches button { width: min(40px, 10%); height: auto; aspect-ratio: 1; padding: 2px; }
+#fitting-a5 .swatches button::before { box-shadow: inset 0 0 0 1px #ffffff38; }
+@media (max-width: 740px) {
+  #fitting-a5 { width: min(95vw, 460px); }
+  #fitting-a5 header { padding: 2px 8px 2px 16px; }
+  #fitting-a5 .options { gap: 10px; }
+  #fitting-a5 .swatches { gap: 2px; }
+}
+@media (max-width: 365px) { #nag-a5 h2 { font-size: 22px; } }
+#fitting-a5 [data-key="background"] button[value="0"] { --tone: #eee9d9; }
+#fitting-a5 [data-key="background"] button[value="1"] { --tone: #20262c; }
+#fitting-a5 [data-key="background"] button[value="2"] { --tone: #12395b; }
+#fitting-a5 [data-key="background"] button[value="3"] { --tone: #124634; }
+#fitting-a5 [data-key="background"] button[value="4"] { --tone: #a9d6e5; }
+#fitting-a5 [data-key="background"] button[value="5"] { --tone: #5f1523; }
+#fitting-a5 [data-key="bezel"] button[value="0"] { --tone: #363e42; }
+#fitting-a5 [data-key="bezel"] button[value="1"] { --tone: #272d32; }
+#fitting-a5 [data-key="bezel"] button[value="2"] { --tone: #102944; }
+#fitting-a5 [data-key="bezel"] button[value="3"] { --tone: #16352e; }
+#fitting-a5 [data-key="bezel"] button[value="4"] { --tone: #204060; }
+#fitting-a5 [data-key="bezel"] button[value="5"] { --tone: #43262d; }
+#fitting-a5 [data-key="bezel"] button[value="6"] { --tone: #fff8e4; }
+#fitting-a5 [data-key="bezel"] button[value="7"] { --tone: #bb252c; }
+#fitting-a5 [data-key="bezel"] button[value="8"] { --tone: #ffb648; }
+#fitting-a5 [data-key="handColor"] button[value="0"] { --tone: linear-gradient(115deg,#c6d6e5 68%,#ff531c 68%); }
+#fitting-a5 [data-key="handColor"] button[value="1"] { --tone: linear-gradient(115deg,#f5c16e 68%,#ff3824 68%); }
+#fitting-a5 [data-key="handColor"] button[value="2"] { --tone: linear-gradient(115deg,#e99268 68%,#ffeaaf 68%); }
+#fitting-a5 [data-key="handColor"] button[value="3"] { --tone: linear-gradient(115deg,#59cdfb 68%,#ff6933 68%); }
+#fitting-a5 [data-key="handColor"] button[value="4"] { --tone: linear-gradient(115deg,#4de3bd 68%,#ffd038 68%); }
+#fitting-a5 [data-key="handColor"] button[value="5"] { --tone: linear-gradient(115deg,#c7f35c 68%,#ff6334 68%); }
+#fitting-a5 [data-key="handColor"] button[value="6"] { --tone: linear-gradient(115deg,#ff9424 68%,#e4faff 68%); }
+#fitting-a5 [data-key="handColor"] button[value="7"] { --tone: linear-gradient(115deg,#ff4b57 68%,#ffce46 68%); }
+#fitting-a5 [data-key="handColor"] button[value="8"] { --tone: linear-gradient(115deg,#c79eff 68%,#4beace 68%); }

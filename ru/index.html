@@ -30,6 +30,8 @@
   <meta name="twitter:image:alt" content="Циферблат NAG-A1 для Wear OS">
   <script defer src="/catalog.js?v=5"></script>
   <script type="module" src="/products/a4/try.js?v=2"></script>
+  <link rel="stylesheet" href="/products/a5/rally.css">
+  <script type="module" src="/products/a5/try.js"></script>
 </head>
 <body>
   <nav><a class="brand" href="./">NAG<small>WATCHES</small></a><div><a href="#catalog">Циферблаты</a><a href="#custom">На заказ</a><a href="privacy/">Конфиденциальность</a><span class="language"><a href="../" lang="en">EN</a><b>RU</b></span></div></nav>
@@ -158,6 +160,36 @@
           <a class="movie" href="https://youtu.be/kIP2MV87ZYg" target="_blank" rel="noopener"><span aria-hidden="true"></span>Видео на YouTube</a>
         </div>
       </article>
+      <article id="nag-a5" aria-labelledby="nag-a5-title">
+        <header>
+          <h2 id="nag-a5-title">NAG-A5 Rally</h2>
+          <span>Wear OS 5+</span>
+        </header>
+        <div class="stage">
+          <div class="dial">
+            <img src="/products/a5/ru-0.webp" alt="NAG-A5 Rally · Классика · Графит · Турбо · Сталь" width="780" height="780" loading="lazy">
+          </div>
+          <button type="button" class="try-on" aria-haspopup="dialog" aria-controls="fitting-a5" hidden>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 5h4m4 0h6M1 11h7m4 0h3"/><circle cx="7" cy="5" r="2"/><circle cx="10" cy="11" r="2"/></svg>
+            Примерить
+          </button>
+          <div class="selector">
+            <button type="button" aria-label="Предыдущий вариант NAG-A5 Rally" data-step="-1">‹</button>
+            <span aria-live="polite">Классика · Графит</span>
+            <button type="button" aria-label="Следующий вариант NAG-A5 Rally" data-step="1">›</button>
+          </div>
+          <div class="styles" role="group" aria-label="Оформление NAG-A5 Rally">
+            <a href="/products/a5/ru-0.webp" title="Классика · Графит" aria-label="Классика · Графит" aria-current="true"><img src="/products/a5/ru-0.webp" alt="NAG-A5 Rally · Классика · Графит · Турбо · Сталь" loading="lazy"></a>
+            <a href="/products/a5/ru-1.webp" title="Карбон · Оранжевый" aria-label="Карбон · Оранжевый"><img src="/products/a5/ru-1.webp" alt="NAG-A5 Rally · Карбон · Оранжевый · Грань · Апельсин" loading="lazy"></a>
+            <a href="/products/a5/ru-2.webp" title="Морская · Кремовый" aria-label="Морская · Кремовый"><img src="/products/a5/ru-2.webp" alt="NAG-A5 Rally · Морская · Кремовый · Ралли · Лёд" loading="lazy"></a>
+            <a href="/products/a5/ru-3.webp" title="Зелёная · Зелёный" aria-label="Зелёная · Зелёный"><img src="/products/a5/ru-3.webp" alt="NAG-A5 Rally · Зелёная · Зелёный · Тонкие · Золото" loading="lazy"></a>
+            <a href="/products/a5/ru-4.webp" title="Лёд · Красный" aria-label="Лёд · Красный"><img src="/products/a5/ru-4.webp" alt="NAG-A5 Rally · Лёд · Красный · Грань · Рубин" loading="lazy"></a>
+            <a href="/products/a5/ru-5.webp" title="Бордо · Бордо" aria-label="Бордо · Бордо"><img src="/products/a5/ru-5.webp" alt="NAG-A5 Rally · Бордо · Бордо · Турбо · Медь" loading="lazy"></a>
+            <a href="/products/a5/ru-6.webp" title="Постоянный экран" aria-label="Постоянный экран"><img src="/products/a5/ru-6.webp" alt="NAG-A5 Rally · Постоянный экран" loading="lazy"></a>
+          </div>
+        </div>
+        <div class="actions"><span>Готовим закрытый тест в Google Play</span></div>
+      </article>
     </div>
     <section id="custom">
       <div>
@@ -192,6 +224,31 @@
         <fieldset data-key="markers"><legend>Часовые метки</legend><div class="choices"><button type="button" value="0">Индексы</button><button type="button" value="1">Арабские</button><button type="button" value="2">Римские</button></div></fieldset>
         <fieldset data-key="digits"><legend>Цифры времени</legend><div class="choices"><button type="button" value="0">Гротеск</button><button type="button" value="1">Антиква</button><button type="button" value="2">Узкие</button></div></fieldset>
         <label class="battery">Заряд <input type="range" min="0" max="100" value="85" aria-label="Заряд батареи"><output>85%</output></label>
+        <div class="fit-end">
+          <label><input type="checkbox"> Режим AOD</label>
+          <button type="button" class="done">Готово</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="fitting-a5" aria-labelledby="fit-title-a5">
+    <header>
+      <h2 id="fit-title-a5">NAG-A5 Rally · Примерка</h2>
+      <button type="button" class="dismiss" aria-label="Закрыть примерку">×</button>
+    </header>
+    <div class="studio">
+      <div class="mirror">
+        <canvas width="900" height="900" role="img" aria-label="NAG-A5 Rally"></canvas>
+        <p role="status">Демонстрационные показания</p>
+      </div>
+      <div class="options">
+        <fieldset data-key="background"><legend>Центр циферблата <output></output></legend><div class="swatches"><button type="button" value="0" title="Классика" aria-label="Классика"></button><button type="button" value="1" title="Карбон" aria-label="Карбон"></button><button type="button" value="2" title="Морская" aria-label="Морская"></button><button type="button" value="3" title="Зелёная" aria-label="Зелёная"></button><button type="button" value="4" title="Лёд" aria-label="Лёд"></button><button type="button" value="5" title="Бордо" aria-label="Бордо"></button></div></fieldset>
+        <fieldset data-key="bezel"><legend>Внешнее кольцо <output></output></legend><div class="swatches"><button type="button" value="0" title="Графит" aria-label="Графит"></button><button type="button" value="1" title="Карбон" aria-label="Карбон"></button><button type="button" value="2" title="Морской" aria-label="Морской"></button><button type="button" value="3" title="Зелёный" aria-label="Зелёный"></button><button type="button" value="4" title="Синий" aria-label="Синий"></button><button type="button" value="5" title="Бордо" aria-label="Бордо"></button><button type="button" value="6" title="Кремовый" aria-label="Кремовый"></button><button type="button" value="7" title="Красный" aria-label="Красный"></button><button type="button" value="8" title="Оранжевый" aria-label="Оранжевый"></button></div></fieldset>
+        <fieldset data-key="handColor"><legend>Цвет стрелок <output></output></legend><div class="swatches"><button type="button" value="0" title="Сталь" aria-label="Сталь"></button><button type="button" value="1" title="Золото" aria-label="Золото"></button><button type="button" value="2" title="Медь" aria-label="Медь"></button><button type="button" value="3" title="Лёд" aria-label="Лёд"></button><button type="button" value="4" title="Мята" aria-label="Мята"></button><button type="button" value="5" title="Лайм" aria-label="Лайм"></button><button type="button" value="6" title="Апельсин" aria-label="Апельсин"></button><button type="button" value="7" title="Рубин" aria-label="Рубин"></button><button type="button" value="8" title="Сирень" aria-label="Сирень"></button></div></fieldset>
+        <fieldset data-key="hands"><legend>Форма стрелок</legend><div class="choices"><button type="button" value="0">Ралли</button><button type="button" value="1">Турбо</button><button type="button" value="2">Тонкие</button><button type="button" value="3">Грань</button></div></fieldset>
+        <fieldset data-key="markers"><legend>Метки</legend><div class="choices"><button type="button" value="0">Штрихи</button><button type="button" value="1">Точки</button><button type="button" value="2">Цифры</button></div></fieldset>
+        <fieldset data-key="layout"><legend>Приборы</legend><div class="choices"><button type="button" value="0">Этап</button><button type="button" value="1">Спринт</button></div></fieldset>
+        <label class="battery">Заряд <input type="range" min="0" max="100" value="78" aria-label="Заряд батареи"><output>78%</output></label>
         <div class="fit-end">
           <label><input type="checkbox"> Режим AOD</label>
           <button type="button" class="done">Готово</button>

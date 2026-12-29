@@ -30,6 +30,8 @@
   <meta name="twitter:image:alt" content="NAG-A1 watch face for Wear OS">
   <script defer src="/catalog.js?v=5"></script>
   <script type="module" src="/products/a4/try.js?v=2"></script>
+  <link rel="stylesheet" href="/products/a5/rally.css">
+  <script type="module" src="/products/a5/try.js"></script>
 </head>
 <body>
   <nav><a class="brand" href="./">NAG<small>WATCHES</small></a><div><a href="#catalog">Watch faces</a><a href="#custom">Custom design</a><a href="privacy/">Privacy</a><span class="language"><b>EN</b><a href="ru/" lang="ru">RU</a></span></div></nav>
@@ -158,6 +160,36 @@
           <a class="movie" href="https://youtu.be/kIP2MV87ZYg" target="_blank" rel="noopener"><span aria-hidden="true"></span>Watch on YouTube</a>
         </div>
       </article>
+      <article id="nag-a5" aria-labelledby="nag-a5-title">
+        <header>
+          <h2 id="nag-a5-title">NAG-A5 Rally</h2>
+          <span>Wear OS 5+</span>
+        </header>
+        <div class="stage">
+          <div class="dial">
+            <img src="/products/a5/en-0.webp" alt="NAG-A5 Rally · Classic · Graphite · Turbo · Steel" width="780" height="780" loading="lazy">
+          </div>
+          <button type="button" class="try-on" aria-haspopup="dialog" aria-controls="fitting-a5" hidden>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 5h4m4 0h6M1 11h7m4 0h3"/><circle cx="7" cy="5" r="2"/><circle cx="10" cy="11" r="2"/></svg>
+            Try on
+          </button>
+          <div class="selector">
+            <button type="button" aria-label="Previous style NAG-A5 Rally" data-step="-1">‹</button>
+            <span aria-live="polite">Classic · Graphite</span>
+            <button type="button" aria-label="Next style NAG-A5 Rally" data-step="1">›</button>
+          </div>
+          <div class="styles" role="group" aria-label="Styles NAG-A5 Rally">
+            <a href="/products/a5/en-0.webp" title="Classic · Graphite" aria-label="Classic · Graphite" aria-current="true"><img src="/products/a5/en-0.webp" alt="NAG-A5 Rally · Classic · Graphite · Turbo · Steel" loading="lazy"></a>
+            <a href="/products/a5/en-1.webp" title="Carbon · Orange" aria-label="Carbon · Orange"><img src="/products/a5/en-1.webp" alt="NAG-A5 Rally · Carbon · Orange · Facet · Orange" loading="lazy"></a>
+            <a href="/products/a5/en-2.webp" title="Marine · Cream" aria-label="Marine · Cream"><img src="/products/a5/en-2.webp" alt="NAG-A5 Rally · Marine · Cream · Rally · Ice" loading="lazy"></a>
+            <a href="/products/a5/en-3.webp" title="Racing Green · Racing Green" aria-label="Racing Green · Racing Green"><img src="/products/a5/en-3.webp" alt="NAG-A5 Rally · Racing Green · Racing Green · Slim · Gold" loading="lazy"></a>
+            <a href="/products/a5/en-4.webp" title="Ice · Red" aria-label="Ice · Red"><img src="/products/a5/en-4.webp" alt="NAG-A5 Rally · Ice · Red · Facet · Ruby" loading="lazy"></a>
+            <a href="/products/a5/en-5.webp" title="Bordeaux · Bordeaux" aria-label="Bordeaux · Bordeaux"><img src="/products/a5/en-5.webp" alt="NAG-A5 Rally · Bordeaux · Bordeaux · Turbo · Copper" loading="lazy"></a>
+            <a href="/products/a5/en-6.webp" title="Always-on display" aria-label="Always-on display"><img src="/products/a5/en-6.webp" alt="NAG-A5 Rally · Always-on display" loading="lazy"></a>
+          </div>
+        </div>
+        <div class="actions"><span>Google Play closed test in preparation</span></div>
+      </article>
     </div>
     <section id="custom">
       <div>
@@ -192,6 +224,31 @@
         <fieldset data-key="markers"><legend>Hour markers</legend><div class="choices"><button type="button" value="0">Batons</button><button type="button" value="1">Arabic</button><button type="button" value="2">Roman</button></div></fieldset>
         <fieldset data-key="digits"><legend>Digital time</legend><div class="choices"><button type="button" value="0">Sans serif</button><button type="button" value="1">Serif</button><button type="button" value="2">Narrow</button></div></fieldset>
         <label class="battery">Battery <input type="range" min="0" max="100" value="85" aria-label="Battery level"><output>85%</output></label>
+        <div class="fit-end">
+          <label><input type="checkbox"> Always-on display</label>
+          <button type="button" class="done">Done</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="fitting-a5" aria-labelledby="fit-title-a5">
+    <header>
+      <h2 id="fit-title-a5">NAG-A5 Rally · Try on</h2>
+      <button type="button" class="dismiss" aria-label="Close preview">×</button>
+    </header>
+    <div class="studio">
+      <div class="mirror">
+        <canvas width="900" height="900" role="img" aria-label="NAG-A5 Rally"></canvas>
+        <p role="status">Sample readings</p>
+      </div>
+      <div class="options">
+        <fieldset data-key="background"><legend>Dial center <output></output></legend><div class="swatches"><button type="button" value="0" title="Classic" aria-label="Classic"></button><button type="button" value="1" title="Carbon" aria-label="Carbon"></button><button type="button" value="2" title="Marine" aria-label="Marine"></button><button type="button" value="3" title="Racing Green" aria-label="Racing Green"></button><button type="button" value="4" title="Ice" aria-label="Ice"></button><button type="button" value="5" title="Bordeaux" aria-label="Bordeaux"></button></div></fieldset>
+        <fieldset data-key="bezel"><legend>Outer ring <output></output></legend><div class="swatches"><button type="button" value="0" title="Graphite" aria-label="Graphite"></button><button type="button" value="1" title="Carbon" aria-label="Carbon"></button><button type="button" value="2" title="Marine" aria-label="Marine"></button><button type="button" value="3" title="Racing Green" aria-label="Racing Green"></button><button type="button" value="4" title="Blue" aria-label="Blue"></button><button type="button" value="5" title="Bordeaux" aria-label="Bordeaux"></button><button type="button" value="6" title="Cream" aria-label="Cream"></button><button type="button" value="7" title="Red" aria-label="Red"></button><button type="button" value="8" title="Orange" aria-label="Orange"></button></div></fieldset>
+        <fieldset data-key="handColor"><legend>Hand color <output></output></legend><div class="swatches"><button type="button" value="0" title="Steel" aria-label="Steel"></button><button type="button" value="1" title="Gold" aria-label="Gold"></button><button type="button" value="2" title="Copper" aria-label="Copper"></button><button type="button" value="3" title="Ice" aria-label="Ice"></button><button type="button" value="4" title="Mint" aria-label="Mint"></button><button type="button" value="5" title="Lime" aria-label="Lime"></button><button type="button" value="6" title="Orange" aria-label="Orange"></button><button type="button" value="7" title="Ruby" aria-label="Ruby"></button><button type="button" value="8" title="Lilac" aria-label="Lilac"></button></div></fieldset>
+        <fieldset data-key="hands"><legend>Hand style</legend><div class="choices"><button type="button" value="0">Rally</button><button type="button" value="1">Turbo</button><button type="button" value="2">Slim</button><button type="button" value="3">Facet</button></div></fieldset>
+        <fieldset data-key="markers"><legend>Hour markers</legend><div class="choices"><button type="button" value="0">Bars</button><button type="button" value="1">Dots</button><button type="button" value="2">Numbers</button></div></fieldset>
+        <fieldset data-key="layout"><legend>Instruments</legend><div class="choices"><button type="button" value="0">Stage</button><button type="button" value="1">Sprint</button></div></fieldset>
+        <label class="battery">Battery <input type="range" min="0" max="100" value="78" aria-label="Battery level"><output>78%</output></label>
         <div class="fit-end">
           <label><input type="checkbox"> Always-on display</label>
           <button type="button" class="done">Done</button>
